@@ -1,0 +1,14 @@
+*.tfstate
+*.tfstate.*
+terraform.tfstate
+terraform.tfstate.backup
+*.tfvars.json
+*.tfplan
+*.plan
+.terraformrc
+terraform.rc
+trufflehog-report.json
+trivy-report.json
+checkov-report.json
+tfsec-report.json
+.terraform/
